@@ -29,7 +29,7 @@ Downloads are on each project's **Releases** page.
 
 ## How the emulators work
 
-The hardware plugins don't model the sound of a pedal. They boot the pedal's own firmware on cycle-accurate emulations of its chips (the 8051 control CPU plus a Motorola DSP563xx or Analog Devices SHARC), so the algorithms are the originals, bit for bit.
+The hardware plugins don't model the sound of a pedal. They boot the pedal's own firmware on emulations of its chips (the 8051 control CPU plus a Motorola DSP563xx or Analog Devices SHARC), so the algorithms are the originals.
 
 ## Support
 
