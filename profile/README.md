@@ -7,7 +7,6 @@
 
 <p align="center">
   <b>Free audio plugins and guitar rigs for Windows, macOS and Linux.</b><br>
-  Real firmware on emulated hardware, not models.
 </p>
 
 <p align="center">
