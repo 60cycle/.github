@@ -6,7 +6,7 @@
 </p>
 
 <p align="center">
-  <b>Free audio plugins and guitar rigs for Windows, macOS and Linux.</b><br>
+  <b>Free audio plugins and guitar rigs for Windows, macOS and Linux.</b>
 </p>
 
 <p align="center">
