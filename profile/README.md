@@ -23,6 +23,7 @@
 | **[redbean](https://github.com/60cycle/redbean)** | Runs the original Line 6 PODxt firmware on an emulated 8051 + SHARC DSP. Bring your own firmware. | VST3 · AU · Standalone |
 | **[echodock](https://github.com/60cycle/echodock)** | Runs the original ToneCore Echo Park DSP program on an emulated DSP56364. Bring your own firmware. | VST3 · AU · Standalone |
 | **[prism-spiral](https://github.com/60cycle/prism-spiral)** | Pitch-shifting harmonizer with a magic feedback loop. | VST3 · AU · LV2 · Standalone |
+| **[reverbatim](https://github.com/60cycle/reverbatim)** | Turns any impulse response into an algorithmic reverb you can play with: longer, darker, wider, frozen. | VST3 · AU |
 
 Downloads are on each project's **Releases** page.
 
