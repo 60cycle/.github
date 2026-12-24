@@ -16,20 +16,25 @@
 
 ## Projects
 
-| | What it is | Formats |
-| --- | --- | --- |
-| **[plectrify](https://github.com/60cycle/plectrify)** | Your pedalboard, without the DAW. Chain amp sims and pedal plugins, split into parallel lanes, map knobs and save whole rigs. One-click TONE3000 captures. | Standalone |
-| **[box4](https://github.com/60cycle/box4)** | Runs the original firmware of the DL4, MM4 and FM4 stompboxes on an emulated 8051 + DSP56300. | VST3 · Standalone |
-| **[redbean](https://github.com/60cycle/redbean)** | Runs the original Line 6 PODxt firmware on an emulated 8051 + SHARC DSP. Bring your own firmware. | VST3 · AU · Standalone |
-| **[echodock](https://github.com/60cycle/echodock)** | Runs the original ToneCore Echo Park DSP program on an emulated DSP56364. Bring your own firmware. | VST3 · AU · Standalone |
-| **[prism-spiral](https://github.com/60cycle/prism-spiral)** | Pitch-shifting harmonizer with a magic feedback loop. | VST3 · AU · LV2 · Standalone |
-| **[reverbatim](https://github.com/60cycle/reverbatim)** | Turns any impulse response into an algorithmic reverb you can play with: longer, darker, wider, frozen. | VST3 · AU |
+<p align="center">
+<a href="https://github.com/60cycle/plectrify"><img src="assets/projects/tile-plectrify.webp" alt="The Plectrify rack with two parallel amp lanes" width="99%"></a>
+<a href="https://github.com/60cycle/pedallab"><img src="assets/projects/tile-pedallab.webp" alt="The four PedalLab pedals: wah, fuzz, phaser and compressor" width="32.6%"></a>
+<a href="https://github.com/60cycle/box4"><img src="assets/projects/tile-box4.webp" alt="The green, blue and purple Box4 pedal faces" width="32.6%"></a>
+<a href="https://github.com/60cycle/redbean"><img src="assets/projects/tile-redbean.webp" alt="The red Redbean amp modeler" width="32.6%"></a>
+<a href="https://github.com/60cycle/echodock"><img src="assets/projects/tile-echodock.webp" alt="The green Echo Dock delay pedal" width="32.6%"></a>
+<a href="https://github.com/60cycle/prism-spiral"><img src="assets/projects/tile-prism-spiral.webp" alt="The cream Prism Spiral pedal with its rainbow stripe" width="32.6%"></a>
+<a href="https://github.com/60cycle/reverbatim"><img src="assets/projects/tile-reverbatim.webp" alt="The Reverbatim decay curve and knobs" width="32.6%"></a>
+</p>
+
+- **[plectrify](https://github.com/60cycle/plectrify)**: Your pedalboard, without the DAW. Chain amp sims and pedal plugins, split into parallel lanes, map knobs and save whole rigs. One-click TONE3000 captures.
+- **[pedallab](https://github.com/60cycle/pedallab)**: Classic wah, fuzz, phaser and compressor pedals, each one simulated from its real circuit.
+- **[box4](https://github.com/60cycle/box4)**: Runs the original firmware of the DL4, MM4 and FM4 stompboxes on an emulated 8051 + DSP56300.
+- **[redbean](https://github.com/60cycle/redbean)**: Runs the original Line 6 PODxt firmware on an emulated 8051 + SHARC DSP. Bring your own firmware.
+- **[echodock](https://github.com/60cycle/echodock)**: Runs the original ToneCore Echo Park DSP program on an emulated DSP56364. Bring your own firmware.
+- **[prism-spiral](https://github.com/60cycle/prism-spiral)**: Pitch-shifting harmonizer with a magic feedback loop.
+- **[reverbatim](https://github.com/60cycle/reverbatim)**: Turns any impulse response into an algorithmic reverb you can play with: longer, darker, wider, frozen.
 
 Downloads are on each project's **Releases** page.
-
-## How the emulators work
-
-The hardware plugins don't model the sound of a pedal. They boot the pedal's own firmware on emulations of its chips (the 8051 control CPU plus a Motorola DSP563xx or Analog Devices SHARC), so the algorithms are the originals.
 
 ## Support
 
